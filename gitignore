@@ -1,0 +1,11 @@
+/vendor
+/node_modules
+/public/build
+/storage/*.key
+.env
+.phpunit.result.cache
+database/database.sqlite
+.DS_Store
+Thumbs.db
+.idea
+.vscode
